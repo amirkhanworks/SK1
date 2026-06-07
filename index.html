@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Shadab Khan — IT Audit & Cybersecurity Consultant</title>
+<meta name="description" content="Independent IT Audit & Cybersecurity Consultant. CISA-qualified, 7+ years Big 4 (PwC & KPMG). Helping financial services organisations manage technology risk, cloud security, and regulatory compliance." />
+<meta property="og:title" content="Shadab Khan — IT Audit & Cybersecurity Consultant" />
+<meta property="og:description" content="CISA-qualified consultant with Big 4 expertise. Available for engagements globally." />
+<meta property="og:type" content="website" />
+
+<!-- Favicon: shield SVG inline as data URI -->
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%230f2027' d='M16 2L4 7v9c0 7.4 5.1 14.3 12 16 6.9-1.7 12-8.6 12-16V7L16 2z'/%3E%3Cpath fill='%2300c6a2' d='M16 6L8 10v6c0 5.1 3.5 9.8 8 11 4.5-1.2 8-5.9 8-11v-6L16 6z'/%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --navy: #0f2027;
+    --navy-mid: #1a3044;
+    --teal: #00c6a2;
+    --teal-dim: #00a489;
+    --teal-faint: rgba(0,198,162,0.08);
+    --off-white: #f7f5f0;
+    --muted: #8a9bb0;
+    --border: rgba(255,255,255,0.07);
+    --text: #e8eef4;
+    --text-dim: #8a9bb0;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--navy);
+    color: var(--text);
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.25rem 2rem;
+    background: rgba(15,32,39,0.92);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .nav-logo {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.1rem;
+    color: var(--off-white);
+    letter-spacing: 0.01em;
+    text-decoration: none;
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-size: 0.8rem;
+    font-weight: 400;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--teal); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    padding: 8rem 2rem 4rem;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .hero-inner {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    align-items: center;
+    width: 100%;
+  }
+
+  .hero-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 1.25rem;
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+  }
+
+  .hero-eyebrow::before {
+    content: '';
+    display: inline-block;
+    width: 28px;
+    height: 1px;
+    background: var(--teal);
+  }
+
+  .hero-name {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(2.8rem, 5vw, 4rem);
+    line-height: 1.1;
+    color: var(--off-white);
+    margin-bottom: 0.5rem;
+  }
+
+  .hero-name em {
+    font-style: italic;
+    color: var(--teal);
+  }
+
+  .hero-title {
+    font-size: 1.05rem;
+    font-weight: 400;
+    color: var(--text-dim);
+    margin-bottom: 1.75rem;
+    line-height: 1.5;
+  }
+
+  .hero-bio {
+    font-size: 1rem;
+    line-height: 1.8;
+    color: var(--text);
+    opacity: 0.85;
+    margin-bottom: 2.5rem;
+  }
+
+  .cta-group {
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 1.5rem;
+    border-radius: 4px;
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-decoration: none;
+    transition: all 0.2s;
+    cursor: pointer;
+  }
+
+  .btn-primary {
+    background: var(--teal);
+    color: var(--navy);
+  }
+
+  .btn-primary:hover {
+    background: var(--teal-dim);
+    transform: translateY(-1px);
+  }
+
+  .btn-outline {
+    border: 1px solid rgba(0,198,162,0.35);
+    color: var(--teal);
+    background: transparent;
+  }
+
+  .btn-outline:hover {
+    border-color: var(--teal);
+    background: var(--teal-faint);
+    transform: translateY(-1px);
+  }
+
+  /* HERO CARD */
+  .hero-card {
+    background: var(--navy-mid);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 2rem;
+  }
+
+  .availability-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    background: rgba(0,198,162,0.1);
+    border: 1px solid rgba(0,198,162,0.25);
+    color: var(--teal);
+    font-size: 0.75rem;
+    font-weight: 500;
+    padding: 0.35rem 0.75rem;
+    border-radius: 100px;
+    margin-bottom: 1.5rem;
+  }
+
+  .availability-badge .dot {
+    width: 6px;
+    height: 6px;
+    background: var(--teal);
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+  }
+
+  @keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+  }
+
+  .stats-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1px;
+    background: var(--border);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-bottom: 1.5rem;
+  }
+
+  .stat {
+    background: var(--navy-mid);
+    padding: 1.1rem 1rem;
+    text-align: center;
+  }
+
+  .stat-number {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.8rem;
+    color: var(--off-white);
+    line-height: 1;
+  }
+
+  .stat-label {
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    margin-top: 0.3rem;
+  }
+
+  .cert-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border);
+    color: var(--text-dim);
+    font-size: 0.72rem;
+    font-weight: 500;
+    padding: 0.3rem 0.6rem;
+    border-radius: 4px;
+    margin: 0.2rem;
+    letter-spacing: 0.04em;
+  }
+
+  /* SECTION GENERIC */
+  section {
+    padding: 5rem 2rem;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .section-label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 0.75rem;
+  }
+
+  .section-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: clamp(1.8rem, 3vw, 2.4rem);
+    color: var(--off-white);
+    line-height: 1.2;
+    margin-bottom: 1rem;
+  }
+
+  .section-sub {
+    font-size: 1rem;
+    color: var(--text-dim);
+    max-width: 540px;
+    margin-bottom: 3rem;
+  }
+
+  /* DIVIDER */
+  .divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  /* SERVICES */
+  .services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5px;
+    background: var(--border);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+
+  .service-card {
+    background: var(--navy);
+    padding: 1.75rem 1.5rem;
+    transition: background 0.2s;
+  }
+
+  .service-card:hover {
+    background: var(--navy-mid);
+  }
+
+  .service-icon {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: var(--teal-faint);
+    border: 1px solid rgba(0,198,162,0.2);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1rem;
+  }
+
+  .service-icon svg {
+    width: 18px;
+    height: 18px;
+    stroke: var(--teal);
+    fill: none;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  .service-name {
+    font-size: 0.95rem;
+    font-weight: 500;
+    color: var(--off-white);
+    margin-bottom: 0.5rem;
+  }
+
+  .service-desc {
+    font-size: 0.85rem;
+    color: var(--text-dim);
+    line-height: 1.6;
+  }
+
+  /* EXPERIENCE */
+  .exp-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .exp-item {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 2rem;
+    padding: 2rem 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .exp-item:last-child { border-bottom: none; }
+
+  .exp-meta {
+    padding-top: 0.15rem;
+  }
+
+  .exp-company {
+    font-size: 0.8rem;
+    font-weight: 500;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--teal);
+    margin-bottom: 0.3rem;
+  }
+
+  .exp-period {
+    font-size: 0.8rem;
+    color: var(--text-dim);
+  }
+
+  .exp-role {
+    font-family: 'DM Serif Display', serif;
+    font-size: 1.25rem;
+    color: var(--off-white);
+    margin-bottom: 0.75rem;
+  }
+
+  .exp-body {
+    font-size: 0.9rem;
+    color: var(--text-dim);
+    line-height: 1.7;
+    margin-bottom: 1rem;
+  }
+
+  .exp-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .tag {
+    font-size: 0.7rem;
+    font-weight: 400;
+    letter-spacing: 0.06em;
+    color: var(--text-dim);
+    border: 1px solid var(--border);
+    padding: 0.2rem 0.55rem;
+    border-radius: 3px;
+  }
+
+  /* SECTORS */
+  .sectors-row {
+    display: grid;
+    grid-template-columns: repeat(4, auto);
+    justify-content: start;
+    gap: 0.75rem;
+    margin-top: 2rem;
+  }
+
+  .sector-pill {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--text-dim);
+    border: 1px solid var(--border);
+    padding: 0.45rem 1rem;
+    border-radius: 100px;
+    transition: all 0.2s;
+  }
+
+  .sector-pill:hover {
+    border-color: rgba(0,198,162,0.35);
+    color: var(--teal);
+    background: var(--teal-faint);
+  }
+
+  /* TECH STACK */
+  .stack-section {
+    background: var(--navy-mid);
+    border-radius: 12px;
+    padding: 2.5rem;
+    margin-top: 3rem;
+  }
+
+  .stack-group {
+    display: grid;
+    grid-template-columns: 160px 1fr;
+    gap: 1rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid var(--border);
+    align-items: start;
+  }
+
+  .stack-group:last-child { border-bottom: none; }
+
+  .stack-label {
+    font-size: 0.7rem;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    padding-top: 0.3rem;
+  }
+
+  .stack-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+  }
+
+  .stack-item {
+    font-size: 0.8rem;
+    font-weight: 400;
+    color: var(--off-white);
+    background: rgba(255,255,255,0.04);
+    border: 1px solid var(--border);
+    padding: 0.3rem 0.7rem;
+    border-radius: 4px;
+  }
+
+  /* CONTACT */
+  .contact-section {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 5rem 2rem;
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .contact-section .section-title {
+    margin-bottom: 0.75rem;
+  }
+
+  .contact-section p {
+    color: var(--text-dim);
+    font-size: 1rem;
+    margin-bottom: 2.5rem;
+  }
+
+  .contact-links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+  }
+
+  /* FOOTER */
+  footer {
+    border-top: 1px solid var(--border);
+    padding: 1.5rem 2rem;
+    text-align: center;
+    font-size: 0.75rem;
+    color: var(--text-dim);
+    max-width: 1100px;
+    margin: 0 auto;
+    opacity: 0.6;
+  }
+
+  /* FADE IN */
+  .fade-up {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+
+  .fade-up.visible {
+    opacity: 1;
+    transform: none;
+  }
+
+  /* MOBILE */
+  @media (max-width: 768px) {
+    nav { padding: 1rem 1.25rem; }
+    .nav-links { display: none; }
+
+    .hero {
+      padding: 6rem 1.25rem 3rem;
+      min-height: auto;
+    }
+
+    .hero-inner {
+      grid-template-columns: 1fr;
+      gap: 2.5rem;
+    }
+
+    section { padding: 3.5rem 1.25rem; }
+
+    .exp-item {
+      grid-template-columns: 1fr;
+      gap: 0.75rem;
+    }
+
+    .stack-group {
+      grid-template-columns: 1fr;
+      gap: 0.5rem;
+    }
+
+    .services-grid { grid-template-columns: 1fr; }
+    .sectors-row { grid-template-columns: repeat(2, auto); }
+    .contact-section { padding: 3.5rem 1.25rem; }
+
+    .stats-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  @media (max-width: 480px) {
+    .cta-group { flex-direction: column; }
+    .btn { justify-content: center; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Shadab Khan</a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-inner">
+
+    <div class="fade-up">
+      <p class="hero-eyebrow">IT Audit &amp; Cybersecurity Consultant</p>
+      <h1 class="hero-name">Shadab<br /><em>Khan</em></h1>
+      <p class="hero-title">CISA · Big 4 · London, UK · Global</p>
+      <p class="hero-bio">
+        Seven years inside PwC and KPMG, auditing some of the world's largest financial institutions. I help organisations understand where their technology controls fail, what regulators will scrutinise, and how to fix it — in language leadership actually acts on.
+      </p>
+      <div class="cta-group">
+        <a href="https://wa.me/447483383634" target="_blank" rel="noopener" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.52 5.853L.057 23.625a.75.75 0 00.918.919l5.919-1.506A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.919 0-3.716-.506-5.27-1.388l-.369-.214-3.894.991.994-3.792-.234-.384A10 10 0 0112 2c5.514 0 10 4.486 10 10s-4.486 10-10 10z"/></svg>
+          WhatsApp
+        </a>
+        <a href="https://linkedin.com/in/shadabazadkhan" target="_blank" rel="noopener" class="btn btn-outline">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+
+    <div class="fade-up" style="transition-delay: 0.15s;">
+      <div class="hero-card">
+        <div class="availability-badge">
+          <span class="dot"></span>
+          Open to engagements
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat">
+            <div class="stat-number">7+</div>
+            <div class="stat-label">Years Big 4</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">50+</div>
+            <div class="stat-label">FS Clients</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">PwC</div>
+            <div class="stat-label">London</div>
+          </div>
+          <div class="stat">
+            <div class="stat-number">KPMG</div>
+            <div class="stat-label">Mumbai</div>
+          </div>
+        </div>
+
+        <div>
+          <span class="cert-badge">✦ CISA — ISACA</span>
+          <span class="cert-badge">✦ SOX &amp; ISAE 3402</span>
+          <span class="cert-badge">✦ ISO 27001</span>
+          <span class="cert-badge">✦ NIST CSF</span>
+          <span class="cert-badge">✦ UK FCA/PRA</span>
+          <span class="cert-badge">✦ DORA</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<hr class="divider" />
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="fade-up">
+    <p class="section-label">What I do</p>
+    <h2 class="section-title">Where I create value</h2>
+    <p class="section-sub">Practical, risk-based engagements that go beyond compliance — designed to improve your control environment and give leadership the clarity to act.</p>
+  </div>
+
+  <div class="services-grid fade-up" style="transition-delay: 0.1s;">
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 12l2 2 4-4M20.618 5.984A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"/></svg>
+      </div>
+      <p class="service-name">IT Audit &amp; Assurance</p>
+      <p class="service-desc">End-to-end IT audit programmes covering ITGC, application controls, and SOC 1/SOC 2 attestations. Risk-based, commercially framed.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+      </div>
+      <p class="service-name">Cybersecurity Risk</p>
+      <p class="service-desc">IAM and privileged access reviews, vulnerability management, incident response readiness — translated into business impact for the board.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M3 15a4 4 0 004 4h9a5 5 0 10-.1-9.999 5.002 5.002 0 10-9.78 2.096A4.001 4.001 0 003 15z"/></svg>
+      </div>
+      <p class="service-name">Cloud Security Review</p>
+      <p class="service-desc">Security posture assessments across AWS, Azure, and GCP — with prioritised remediation aligned to regulatory expectations.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+      </div>
+      <p class="service-name">Regulatory Compliance</p>
+      <p class="service-desc">FCA/PRA, DORA, GDPR, MiFID II readiness assessments. ISO 27001 gap analysis, NIST CSF evaluations, and audit committee reporting.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4"/></svg>
+      </div>
+      <p class="service-name">ERP &amp; Application Controls</p>
+      <p class="service-desc">SAP, Oracle, and Workday control reviews. Segregation of duties testing with SQL-based analytics to eliminate manual effort.</p>
+    </div>
+
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+      </div>
+      <p class="service-name">Fractional &amp; In-House Advisory</p>
+      <p class="service-desc">Embedded or fractional IT audit leadership for organisations building or scaling their internal audit function. Board and audit committee ready.</p>
+    </div>
+
+  </div>
+</section>
+
+<hr class="divider" />
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="fade-up">
+    <p class="section-label">Background</p>
+    <h2 class="section-title">Where I've worked</h2>
+    <p class="section-sub">Over seven years across two continents and two of the world's most respected audit firms, working with flagship financial institutions from the outside — and in.</p>
+  </div>
+
+  <div class="exp-list fade-up" style="transition-delay: 0.1s;">
+
+    <div class="exp-item">
+      <div class="exp-meta">
+        <p class="exp-company">PwC UK</p>
+        <p class="exp-period">Oct 2022 – Present</p>
+      </div>
+      <div>
+        <p class="exp-role">Senior Associate / Assistant Manager — IT Audit</p>
+        <p class="exp-body">
+          Owns delivery of 8–12 IT audit engagements per year for FTSE 100 financial services clients. Acts as day-to-day relationship lead, trusted adviser, and independent voice on technology risk. Presents risk findings and remediation roadmaps directly to CIOs, CFOs, and Audit Committees. Coaches and develops teams of 4–6 junior associates.
+        </p>
+        <div class="exp-tags">
+          <span class="tag">ITGC</span>
+          <span class="tag">SOC 1 / SOC 2</span>
+          <span class="tag">Cybersecurity</span>
+          <span class="tag">Cloud Security</span>
+          <span class="tag">FTSE 100</span>
+          <span class="tag">C-Suite Reporting</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="exp-item">
+      <div class="exp-meta">
+        <p class="exp-company">KPMG Mumbai</p>
+        <p class="exp-period">Jun 2018 – Oct 2022</p>
+      </div>
+      <div>
+        <p class="exp-role">Senior Consultant — IT Audit &amp; Risk Assurance</p>
+        <p class="exp-body">
+          Progressed from Consultant to Senior Consultant over four years. Designed and delivered risk-based IT audit programmes for banking, insurance, and fintech clients across India, the US, Europe, and APAC. Built an SQL-based analytics toolkit automating segregation of duties testing, cutting manual effort by ~30%.
+        </p>
+        <div class="exp-tags">
+          <span class="tag">ISO 27001</span>
+          <span class="tag">GDPR Readiness</span>
+          <span class="tag">NIST CSF</span>
+          <span class="tag">ERP Controls</span>
+          <span class="tag">Data Analytics</span>
+          <span class="tag">Vendor Risk</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- SECTORS -->
+  <div class="fade-up" style="margin-top: 3rem; transition-delay: 0.15s;">
+    <p class="section-label">Sector depth</p>
+    <div class="sectors-row">
+      <span class="sector-pill">Banking &amp; Financial Services</span>
+      <span class="sector-pill">Insurance</span>
+      <span class="sector-pill">Fintech</span>
+      <span class="sector-pill">Capital Markets</span>
+      <span class="sector-pill">Technology &amp; IT Services</span>
+      <span class="sector-pill">Telecommunications</span>
+      <span class="sector-pill">Oil &amp; Gas</span>
+      <span class="sector-pill">Manufacturing</span>
+    </div>
+  </div>
+
+  <!-- TECH STACK -->
+  <div class="stack-section fade-up" style="transition-delay: 0.2s;">
+    <p class="section-label" style="margin-bottom:1.5rem;">Frameworks &amp; Tools</p>
+
+    <div class="stack-group">
+      <span class="stack-label">Audit &amp; Risk</span>
+      <div class="stack-items">
+        <span class="stack-item">SOX</span>
+        <span class="stack-item">ISAE 3402</span>
+        <span class="stack-item">PCAOB</span>
+        <span class="stack-item">COBIT</span>
+        <span class="stack-item">ISO 27001</span>
+        <span class="stack-item">NIST CSF</span>
+        <span class="stack-item">PCI-DSS</span>
+      </div>
+    </div>
+
+    <div class="stack-group">
+      <span class="stack-label">Regulatory</span>
+      <div class="stack-items">
+        <span class="stack-item">UK FCA / PRA</span>
+        <span class="stack-item">DORA</span>
+        <span class="stack-item">GDPR</span>
+        <span class="stack-item">MiFID II</span>
+        <span class="stack-item">APRA CPS 234</span>
+      </div>
+    </div>
+
+    <div class="stack-group">
+      <span class="stack-label">Cloud</span>
+      <div class="stack-items">
+        <span class="stack-item">AWS</span>
+        <span class="stack-item">Microsoft Azure</span>
+        <span class="stack-item">Google Cloud</span>
+      </div>
+    </div>
+
+    <div class="stack-group">
+      <span class="stack-label">ERP &amp; Systems</span>
+      <div class="stack-items">
+        <span class="stack-item">SAP</span>
+        <span class="stack-item">Oracle</span>
+        <span class="stack-item">Workday</span>
+        <span class="stack-item">Bloomberg AIM</span>
+        <span class="stack-item">IBM DB2</span>
+        <span class="stack-item">AS400</span>
+      </div>
+    </div>
+
+    <div class="stack-group">
+      <span class="stack-label">Analytics</span>
+      <div class="stack-items">
+        <span class="stack-item">SQL</span>
+        <span class="stack-item">Power BI</span>
+        <span class="stack-item">R Studio</span>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<div class="contact-section fade-up">
+  <p class="section-label">Get in touch</p>
+  <h2 class="section-title">Let's work together</h2>
+  <p>Available for project engagements, fractional audit leadership, and permanent roles globally. Based in London. Response within 24 hours.</p>
+  <div class="contact-links">
+    <a href="https://wa.me/447483383634" target="_blank" rel="noopener" class="btn btn-primary">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.126.553 4.122 1.52 5.853L.057 23.625a.75.75 0 00.918.919l5.919-1.506A11.944 11.944 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.919 0-3.716-.506-5.27-1.388l-.369-.214-3.894.991.994-3.792-.234-.384A10 10 0 0112 2c5.514 0 10 4.486 10 10s-4.486 10-10 10z"/></svg>
+      WhatsApp Me
+    </a>
+    <a href="https://linkedin.com/in/shadabazadkhan" target="_blank" rel="noopener" class="btn btn-outline">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+      Connect on LinkedIn
+    </a>
+    <a href="mailto:shadab.khan9126@gmail.com" class="btn btn-outline">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+      Email
+    </a>
+  </div>
+</div>
+
+<footer>
+  © 2025 Shadab Khan · London, UK · Available globally
+</footer>
+
+<script>
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        e.target.classList.add('visible');
+        observer.unobserve(e.target);
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
